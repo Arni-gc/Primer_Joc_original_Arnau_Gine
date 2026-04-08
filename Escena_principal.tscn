@@ -1,0 +1,92 @@
+[gd_scene format=3 uid="uid://8nverfhokc50"]
+
+[ext_resource type="PackedScene" uid="uid://bf7bpx6nuhpnx" path="res://bárbaro.tscn" id="1_e5o5u"]
+[ext_resource type="Texture2D" uid="uid://isrd5oda42u8" path="res://Fons.jpg" id="1_yoc33"]
+[ext_resource type="PackedScene" uid="uid://dx4vy0tsabwvb" path="res://arquera.tscn" id="2_e5o5u"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_yoc33"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_3540j"]
+distance = -647.0
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_e5o5u"]
+normal = Vector2(1, -4.371139e-08)
+distance = 7.0
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_aiu8u"]
+normal = Vector2(1, 0)
+distance = 2.0
+
+[node name="Node2D" type="Node2D" unique_id=2142120726]
+
+[node name="Fons" type="Sprite2D" parent="." unique_id=1650169021]
+position = Vector2(577, 324.5)
+scale = Vector2(1.5999998, 0.90138894)
+texture = ExtResource("1_yoc33")
+
+[node name="Arquera" parent="." unique_id=440097985 instance=ExtResource("2_e5o5u")]
+position = Vector2(302.00003, 108.00001)
+
+[node name="Arquera4" parent="." unique_id=2141689235 instance=ExtResource("2_e5o5u")]
+position = Vector2(109.00003, 503)
+
+[node name="Arquera5" parent="." unique_id=892180545 instance=ExtResource("2_e5o5u")]
+position = Vector2(162.00003, 172)
+
+[node name="Arquera6" parent="." unique_id=1977321969 instance=ExtResource("2_e5o5u")]
+position = Vector2(617, 461)
+
+[node name="Arquera7" parent="." unique_id=563389857 instance=ExtResource("2_e5o5u")]
+position = Vector2(632, 173)
+
+[node name="Arquera8" parent="." unique_id=1821591905 instance=ExtResource("2_e5o5u")]
+position = Vector2(851, 494)
+
+[node name="Arquera9" parent="." unique_id=755170704 instance=ExtResource("2_e5o5u")]
+position = Vector2(703, 301)
+
+[node name="Arquera10" parent="." unique_id=1791865536 instance=ExtResource("2_e5o5u")]
+position = Vector2(809, 121)
+
+[node name="Arquera11" parent="." unique_id=885999315 instance=ExtResource("2_e5o5u")]
+position = Vector2(456, 316)
+
+[node name="Bárbaro" parent="." unique_id=205183742 instance=ExtResource("1_e5o5u")]
+position = Vector2(112, 314)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=989351671]
+position = Vector2(0, -7)
+rotation = 1.5707964
+disable_mode = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=272938971]
+position = Vector2(5, 1)
+shape = SubResource("WorldBoundaryShape2D_yoc33")
+
+[node name="StaticBody2D4" type="StaticBody2D" parent="." unique_id=1791598945]
+position = Vector2(1156, 647)
+rotation = -3.1415925
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D4" unique_id=1988741572]
+shape = SubResource("WorldBoundaryShape2D_3540j")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=2142147618]
+position = Vector2(1, 650)
+rotation = 4.712389
+disable_mode = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=336008132]
+shape = SubResource("WorldBoundaryShape2D_e5o5u")
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="." unique_id=987886917]
+position = Vector2(1152, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3" unique_id=1429508161]
+position = Vector2(3, 646)
+rotation = 3.1415927
+shape = SubResource("WorldBoundaryShape2D_aiu8u")
+
+[node name="Label" type="Label" parent="." unique_id=19675829]
+offset_right = 58.0
+offset_bottom = 23.0
+text = "Punts:0"

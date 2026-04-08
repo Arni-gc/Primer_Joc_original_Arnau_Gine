@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bf7bpx6nuhpnx"]
+
+[ext_resource type="Script" uid="uid://c5ddkhbd1lfn1" path="res://bárbaro.gd" id="1_bk3yh"]
+[ext_resource type="Texture2D" uid="uid://8anvd872ci5" path="res://Bárbaro.png" id="1_fhgkq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v6i6k"]
+size = Vector2(117, 97)
+
+[node name="Bárbaro" type="CharacterBody2D" unique_id=538782374]
+script = ExtResource("1_bk3yh")
+
+[node name="Bárbaro" type="Sprite2D" parent="." unique_id=205183742]
+scale = Vector2(0.20273973, 0.2460733)
+texture = ExtResource("1_fhgkq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1339286637]
+position = Vector2(-0.5, 1.5)
+shape = SubResource("RectangleShape2D_v6i6k")

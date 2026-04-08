@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dx4vy0tsabwvb"]
+
+[ext_resource type="Script" uid="uid://yxdf02a78u5a" path="res://arquera.gd" id="1_ivxpv"]
+[ext_resource type="Texture2D" uid="uid://c3tld1lvjlx5d" path="res://Arquera_info.webp" id="1_xqfr8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ivxpv"]
+size = Vector2(56, 114)
+
+[node name="Arquera" type="Area2D" unique_id=440097985]
+scale = Vector2(0.8, 0.8)
+script = ExtResource("1_ivxpv")
+
+[node name="ArqueraInfo" type="Sprite2D" parent="." unique_id=70448820]
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("1_xqfr8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=684377825]
+position = Vector2(7, -17)
+shape = SubResource("RectangleShape2D_ivxpv")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
